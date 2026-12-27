@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Camera, Compass, Heart, Home, MessageCircle, Plus, ShieldCheck, UserRound } from "lucide-react";
-import { hasSupabaseConfig } from "./lib/supabase";
-import { prepareTelegramApp, telegramInitData, telegramUser } from "./lib/telegram";
+import { hasSupabaseConfig } from "./supabase;
+import { prepareTelegramApp, telegramInitData, telegramUser } from "./telegram;
 
 type Tab = "home" | "search" | "create" | "messages" | "profile";
 
